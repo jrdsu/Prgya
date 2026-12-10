@@ -1,0 +1,235 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinic Settings — PRAGYA HOMEO CLINIC</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="994baa93bcd4b7ee===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#005F49',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D8F5EA',
+        'on-primary-container': '#00382A',
+        'secondary': '#006399',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E0F0FF',
+        'on-secondary-container': '#003352',
+        'tertiary': '#873D33',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFE9E5',
+        'on-tertiary-container': '#5A1B14',
+        'success': '#0D7A5F',
+        'on-success': '#FFFFFF',
+        'success-container': '#D8F5EA',
+        'on-success-container': '#00382A',
+        'warning': '#9A5B00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF0D6',
+        'on-warning-container': '#4D2B00',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#690005',
+        'background': '#F6FAF6',
+        'on-background': '#181D1A',
+        'surface': '#F6FAF6',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F0F5F0',
+        'surface-container': '#EBEFEB',
+        'surface-container-high': '#E5E9E5',
+        'surface-container-highest': '#DFE4DF',
+        'on-surface': '#181D1A',
+        'surface-variant': '#D9E5DE',
+        'on-surface-variant': '#3E4944',
+        'outline': '#6E7A74',
+        'outline-variant': '#BDC9C2',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;family=Red+Hat+Display:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col max-w-md mx-auto bg-surface">
+
+    <!-- Contextual Task Header -->
+    <header class="sticky top-0 z-20 bg-surface-container-lowest border-b border-outline-variant px-page-margin py-gutter-md">
+      <div class="flex items-center gap-gutter-md min-w-0">
+        <!-- COMPONENT: button-icon -->
+        <a href="../dashboard/Dashboard.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to Dashboard" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-low text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+        </a>
+        <div class="min-w-0">
+          <h1 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">Settings</h1>
+          <p class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">PRAGYA HOMEO CLINIC</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Settings Form -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg pb-28">
+
+      <form id="clinic-settings-form" class="flex flex-col gap-gutter-lg" onsubmit="return false;">
+
+        <!-- 1. Clinic Identity -->
+        <section class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-lg">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Clinic Profile</h2>
+
+          <!-- Clinic Logo (Optional) -->
+          <div class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-md bg-surface-container-low border border-outline-variant">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-12 h-12 rounded-md bg-primary text-on-primary inline-flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-lg-mobile" aria-hidden="true">local_hospital</span>
+              </div>
+              <div>
+                <p class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Clinic Logo</p>
+                <p class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">Optional • Shown on Rx PDF</p>
+              </div>
+            </div>
+            <button type="button" class="px-gutter-md py-gutter-xs min-h-[36px] rounded-md bg-surface-container-lowest border border-outline-variant text-primary font-label text-label-md" data-design-text-token="label-md">Change</button>
+          </div>
+
+          <label class="flex flex-col gap-gutter-xs w-full">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Clinic Name</span>
+            <input type="text" value="PRAGYA HOMEO CLINIC" class="w-full min-h-[48px] px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest border border-outline-variant text-body-lg text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs w-full">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Doctor Name</span>
+            <input type="text" value="Dr. Pragya Verma (BHMS)" class="w-full min-h-[48px] px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest border border-outline-variant text-body-lg text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs w-full">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Clinic Mobile Number</span>
+            <input type="tel" value="+91 94258 07257" class="w-full min-h-[48px] px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest border border-outline-variant font-mono text-mono-md text-on-surface tabular-nums focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs w-full">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Clinic Address</span>
+            <textarea rows="2" class="w-full px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest border border-outline-variant text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">14, Civil Lines, Near Hospital Road, Jabalpur (M.P.)</textarea>
+          </label>
+        </section>
+
+        <!-- 2. Prescription & Date Formatting -->
+        <section class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-lg">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Prescription &amp; Format</h2>
+
+          <label class="flex flex-col gap-gutter-xs w-full">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Prescription Header</span>
+            <input type="text" value="PRAGYA HOMEO CLINIC — Classical Homeopathy" class="w-full min-h-[48px] px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest border border-outline-variant text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs w-full">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Prescription Footer</span>
+            <textarea rows="2" class="w-full px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest border border-outline-variant text-body-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">Follow-up after 7 days. Keep medicines away from strong odors.</textarea>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs w-full">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Date Format</span>
+            <select class="w-full min-h-[48px] px-gutter-md py-gutter-sm rounded-md bg-surface-container-lowest border border-outline-variant font-mono text-mono-md text-on-surface focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+              <option selected>DD MMM YYYY (10 Dec 2026)</option>
+              <option>DD/MM/YYYY (10/12/2026)</option>
+              <option>YYYY-MM-DD (2026-12-10)</option>
+            </select>
+          </label>
+        </section>
+
+        <!-- 3. Data & About -->
+        <section class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Data &amp; Application</h2>
+
+          <a href="../backup-restore/BackupRestore.html" class="flex items-center justify-between gap-gutter-sm p-gutter-md rounded-md bg-surface-container-low hover:bg-surface-container">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">backup</span>
+              <div>
+                <p class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Backup &amp; Restore</p>
+                <p class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">Export or restore local SQLite DB</p>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-on-surface-variant text-headline-md" aria-hidden="true">chevron_right</span>
+          </a>
+
+          <div class="pt-gutter-sm border-t border-surface-container flex flex-col gap-gutter-xs">
+            <p class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">About Application</p>
+            <p class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">PRAGYA HOMEO CLINIC v1.0.0 • Standalone Offline Android App • Zero Internet Permissions</p>
+          </div>
+        </section>
+
+      </form>
+    </main>
+
+    <!-- Sticky Bottom Save Dock -->
+    <footer class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-surface-container-lowest border-t border-outline-variant px-page-margin py-gutter-md z-20">
+      <!-- COMPONENT: button-with-icon -->
+      <button type="submit" form="clinic-settings-form" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-xl py-gutter-md rounded-md bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">save</span>
+        <span data-design-text-token="label-lg">Save Clinic Settings</span>
+      </button>
+    </footer>
+
+  </div>
+
+
+</body></html>

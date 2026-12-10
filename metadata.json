@@ -1,0 +1,6 @@
+{
+  "name": "PRAGYA HOMEO CLINIC",
+  "description": "Offline-first homeopathic clinic management for patient records, prescriptions, medicine stock register, Excel reports, and local backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,226 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Backup &amp; Restore — PRAGYA HOMEO CLINIC</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="994baa93bcd4b7ee===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#005F49',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#D8F5EA',
+        'on-primary-container': '#00382A',
+        'secondary': '#006399',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E0F0FF',
+        'on-secondary-container': '#003352',
+        'tertiary': '#873D33',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#FFE9E5',
+        'on-tertiary-container': '#5A1B14',
+        'success': '#0D7A5F',
+        'on-success': '#FFFFFF',
+        'success-container': '#D8F5EA',
+        'on-success-container': '#00382A',
+        'warning': '#9A5B00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF0D6',
+        'on-warning-container': '#4D2B00',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#690005',
+        'background': '#F6FAF6',
+        'on-background': '#181D1A',
+        'surface': '#F6FAF6',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F0F5F0',
+        'surface-container': '#EBEFEB',
+        'surface-container-high': '#E5E9E5',
+        'surface-container-highest': '#DFE4DF',
+        'on-surface': '#181D1A',
+        'surface-variant': '#D9E5DE',
+        'on-surface-variant': '#3E4944',
+        'outline': '#6E7A74',
+        'outline-variant': '#BDC9C2',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;family=Red+Hat+Display:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col max-w-md mx-auto bg-surface">
+
+    <!-- Contextual Task Header -->
+    <header class="sticky top-0 z-20 bg-surface-container-lowest border-b border-outline-variant px-page-margin py-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-md min-w-0">
+          <!-- COMPONENT: button-icon -->
+          <a href="../dashboard/Dashboard.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Back to Dashboard" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-low text-on-surface transition-colors duration-state-change ease-state-change hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">arrow_back</span>
+          </a>
+          <div class="min-w-0">
+            <h1 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">Backup &amp; Restore</h1>
+            <p class="font-body text-label-md text-on-surface-variant" data-design-text-token="label-md">PRAGYA HOMEO CLINIC</p>
+          </div>
+        </div>
+        <!-- COMPONENT: badge-success -->
+        <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md shrink-0">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">lock</span>
+          <span data-design-text-token="label-md">Local Only</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-lg pb-12">
+
+      <!-- Local Database Summary -->
+      <section class="bg-primary-container/60 border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div>
+            <h2 class="font-title text-title-md text-on-primary-container" data-design-text-token="title-md">Local Clinic Database</h2>
+            <p class="font-mono text-label-md text-on-primary-container tabular-nums" data-design-text-token="label-md">Last backup: 09 Dec 2026 • 4.2 MB</p>
+          </div>
+          <span class="material-symbols-outlined text-headline-lg-mobile text-on-primary-container" aria-hidden="true">database</span>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-outline-variant/50">
+          <div class="font-body text-label-md text-on-primary-container tabular-nums" data-design-text-token="label-md">1,248 Patients</div>
+          <div class="font-body text-label-md text-on-primary-container tabular-nums" data-design-text-token="label-md">3,410 Prescriptions</div>
+          <div class="font-body text-label-md text-on-primary-container tabular-nums" data-design-text-token="label-md">342 Medicines</div>
+          <div class="font-body text-label-md text-on-primary-container tabular-nums" data-design-text-token="label-md">Full Stock Ledger</div>
+        </div>
+      </section>
+
+      <!-- Create & Export Backup -->
+      <section class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Create Backup</h2>
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+          Save a complete copy of all patient records, prescriptions, medicines, and stock transactions to internal storage or an external folder.
+        </p>
+
+        <div class="flex items-center justify-between gap-gutter-sm p-gutter-md rounded-md bg-surface-container-low border border-outline-variant">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <span class="material-symbols-outlined text-secondary text-headline-md shrink-0" aria-hidden="true">folder</span>
+            <span class="font-mono text-label-md text-on-surface truncate" data-design-text-token="label-md">Documents/PragyaBackup</span>
+          </div>
+          <button type="button" class="font-label text-label-md text-secondary hover:underline shrink-0" data-design-text-token="label-md">Choose</button>
+        </div>
+
+        <!-- COMPONENT: button-with-icon -->
+        <button type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-xl py-gutter-md rounded-md bg-primary text-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-on-primary-container">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">backup</span>
+          <span data-design-text-token="label-lg">Create &amp; Export Backup</span>
+        </button>
+      </section>
+
+      <!-- Restore Database -->
+      <section class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Restore Database</h2>
+
+        <div class="p-gutter-md rounded-md bg-warning-container text-on-warning-container flex items-start gap-gutter-sm">
+          <span class="material-symbols-outlined text-headline-md shrink-0" aria-hidden="true">warning</span>
+          <p class="font-body text-label-md text-on-warning-container" data-design-text-token="label-md">
+            Restoring replaces current device data. Confirmation is required before any existing records are overwritten.
+          </p>
+        </div>
+
+        <button type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-xl py-gutter-md rounded-md bg-secondary-container text-on-secondary-container border border-outline-variant font-label text-label-lg hover:bg-secondary hover:text-on-secondary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">restore</span>
+          <span data-design-text-token="label-lg">Select Backup File to Restore</span>
+        </button>
+      </section>
+
+      <!-- Recent Local Backups -->
+      <section aria-labelledby="recent-backups-heading" class="flex flex-col gap-gutter-md">
+        <h2 id="recent-backups-heading" class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Recent Backups</h2>
+
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <div class="min-w-0">
+            <h3 class="font-mono text-mono-md text-on-surface truncate" data-design-text-token="mono-md">PragyaClinic_09Dec2026.db</h3>
+            <p class="font-body text-label-md text-on-surface-variant tabular-nums" data-design-text-token="label-md">09 Dec 2026, 08:30 PM • 4.2 MB</p>
+          </div>
+          <button type="button" aria-label="Share backup file" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface-container-low text-secondary hover:bg-secondary-container shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">share</span>
+          </button>
+        </article>
+
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-lg p-gutter-lg flex items-center justify-between gap-gutter-md">
+          <div class="min-w-0">
+            <h3 class="font-mono text-mono-md text-on-surface truncate" data-design-text-token="mono-md">PragyaClinic_01Dec2026.db</h3>
+            <p class="font-body text-label-md text-on-surface-variant tabular-nums" data-design-text-token="label-md">01 Dec 2026, 09:15 PM • 3.9 MB</p>
+          </div>
+          <button type="button" aria-label="Share backup file" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-surface-container-low text-secondary hover:bg-secondary-container shrink-0">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">share</span>
+          </button>
+        </article>
+      </section>
+
+    </main>
+  </div>
+
+
+</body></html>
